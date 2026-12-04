@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03 08:58:47",
-  "scanned_count": 0,
+  "generated_at": "2026-12-04 16:00:35",
+  "scanned_count": 400,
   "momentum_conditions": {
     "volume_surge_ratio": 2.0,
     "price_change_min_pct": 3.0
@@ -42,9 +42,173 @@
     "high_proximity_max_pct": 10.0,
     "note": "AI 추천 종목은 실제 ML 모델이 아니라 정규화된 지표의 가중합(규칙 기반) 점수입니다. 백테스트 결과 당일/익일 단타보다 3~5일 관점에서 유효했습니다."
   },
-  "momentum_results": [],
+  "momentum_results": [
+    {
+      "code": "065350",
+      "name": "신성델타테크",
+      "market": "KOSDAQ",
+      "price": 42500,
+      "volume_ratio": 8.66,
+      "price_change_pct": 29.77,
+      "score": 23.55
+    },
+    {
+      "code": "356680",
+      "name": "엑스게이트",
+      "market": "KOSDAQ",
+      "price": 31650,
+      "volume_ratio": 5.66,
+      "price_change_pct": 22.44,
+      "score": 16.88
+    },
+    {
+      "code": "089970",
+      "name": "브이엠",
+      "market": "KOSDAQ",
+      "price": 42100,
+      "volume_ratio": 3.92,
+      "price_change_pct": 7.12,
+      "score": 7.48
+    },
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": "KOSDAQ",
+      "price": 60800,
+      "volume_ratio": 4.01,
+      "price_change_pct": 4.65,
+      "score": 6.33
+    },
+    {
+      "code": "092870",
+      "name": "엑시콘",
+      "market": "KOSDAQ",
+      "price": 65900,
+      "volume_ratio": 2.68,
+      "price_change_pct": 5.27,
+      "score": 5.32
+    }
+  ],
   "value_results": [],
-  "crash_results": [],
+  "crash_results": [
+    {
+      "code": "950160",
+      "name": "코오롱티슈진",
+      "market": "KOSDAQ",
+      "price": 13040,
+      "volume_ratio": 4.25,
+      "price_change_pct": -16.2,
+      "score": 12.35
+    },
+    {
+      "code": "456010",
+      "name": "아이씨티케이",
+      "market": "KOSDAQ",
+      "price": 33700,
+      "volume_ratio": 6.63,
+      "price_change_pct": -6.39,
+      "score": 9.83
+    },
+    {
+      "code": "064400",
+      "name": "LG씨엔에스",
+      "market": "KOSPI",
+      "price": 84800,
+      "volume_ratio": 5.03,
+      "price_change_pct": -8.82,
+      "score": 9.44
+    },
+    {
+      "code": "277810",
+      "name": "레인보우로보틱스",
+      "market": "KOSDAQ",
+      "price": 513000,
+      "volume_ratio": 2.52,
+      "price_change_pct": -13.64,
+      "score": 9.34
+    },
+    {
+      "code": "290550",
+      "name": "디케이티",
+      "market": "KOSDAQ",
+      "price": 30700,
+      "volume_ratio": 2.05,
+      "price_change_pct": -14.25,
+      "score": 9.17
+    },
+    {
+      "code": "124500",
+      "name": "아이티센글로벌",
+      "market": "KOSDAQ",
+      "price": 21450,
+      "volume_ratio": 3.6,
+      "price_change_pct": -7.34,
+      "score": 7.27
+    },
+    {
+      "code": "050890",
+      "name": "쏠리드",
+      "market": "KOSDAQ",
+      "price": 9470,
+      "volume_ratio": 2.96,
+      "price_change_pct": -8.59,
+      "score": 7.26
+    },
+    {
+      "code": "001440",
+      "name": "대한전선",
+      "market": "KOSPI",
+      "price": 21650,
+      "volume_ratio": 2.27,
+      "price_change_pct": -9.22,
+      "score": 6.88
+    },
+    {
+      "code": "267260",
+      "name": "HD현대일렉트릭",
+      "market": "KOSPI",
+      "price": 548000,
+      "volume_ratio": 2.29,
+      "price_change_pct": -9.12,
+      "score": 6.85
+    },
+    {
+      "code": "377300",
+      "name": "카카오페이",
+      "market": "KOSPI",
+      "price": 33850,
+      "volume_ratio": 2.27,
+      "price_change_pct": -6.62,
+      "score": 5.58
+    },
+    {
+      "code": "052690",
+      "name": "한전기술",
+      "market": "KOSPI",
+      "price": 77700,
+      "volume_ratio": 2.42,
+      "price_change_pct": -5.59,
+      "score": 5.21
+    },
+    {
+      "code": "030520",
+      "name": "한컴",
+      "market": "KOSDAQ",
+      "price": 17440,
+      "volume_ratio": 3.32,
+      "price_change_pct": -3.43,
+      "score": 5.04
+    },
+    {
+      "code": "211050",
+      "name": "인카금융서비스",
+      "market": "KOSDAQ",
+      "price": 10160,
+      "volume_ratio": 2.18,
+      "price_change_pct": -3.79,
+      "score": 4.08
+    }
+  ],
   "presurge_today_candidates": [],
   "presurge_signal": [],
   "presurge_volume_explosion": [],

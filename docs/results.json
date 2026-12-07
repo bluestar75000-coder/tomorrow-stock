@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 16:00:35",
+  "generated_at": "2026-12-07 20:50:10",
   "scanned_count": 400,
   "momentum_conditions": {
     "volume_surge_ratio": 2.0,
@@ -44,49 +44,193 @@
   },
   "momentum_results": [
     {
-      "code": "065350",
-      "name": "신성델타테크",
+      "code": "053300",
+      "name": "한국정보인증",
       "market": "KOSDAQ",
-      "price": 42500,
-      "volume_ratio": 8.66,
-      "price_change_pct": 29.77,
-      "score": 23.55
+      "price": 10940,
+      "volume_ratio": 26.66,
+      "price_change_pct": 29.93,
+      "score": 41.62
+    },
+    {
+      "code": "052400",
+      "name": "코나아이",
+      "market": "KOSDAQ",
+      "price": 28850,
+      "volume_ratio": 10.65,
+      "price_change_pct": 16.1,
+      "score": 18.7
+    },
+    {
+      "code": "003380",
+      "name": "하림지주",
+      "market": "KOSDAQ",
+      "price": 12870,
+      "volume_ratio": 5.29,
+      "price_change_pct": 15.12,
+      "score": 12.85
+    },
+    {
+      "code": "012630",
+      "name": "HDC",
+      "market": "KOSPI",
+      "price": 23350,
+      "volume_ratio": 4.15,
+      "price_change_pct": 14.18,
+      "score": 11.25
+    },
+    {
+      "code": "456010",
+      "name": "아이씨티케이",
+      "market": "KOSDAQ",
+      "price": 39500,
+      "volume_ratio": 2.25,
+      "price_change_pct": 17.21,
+      "score": 10.85
+    },
+    {
+      "code": "004990",
+      "name": "롯데지주",
+      "market": "KOSPI",
+      "price": 25900,
+      "volume_ratio": 2.58,
+      "price_change_pct": 16.14,
+      "score": 10.65
+    },
+    {
+      "code": "030520",
+      "name": "한컴",
+      "market": "KOSDAQ",
+      "price": 19040,
+      "volume_ratio": 5.27,
+      "price_change_pct": 9.17,
+      "score": 9.86
+    },
+    {
+      "code": "010130",
+      "name": "고려아연",
+      "market": "KOSPI",
+      "price": 1020000,
+      "volume_ratio": 3.5,
+      "price_change_pct": 12.58,
+      "score": 9.79
+    },
+    {
+      "code": "078930",
+      "name": "GS",
+      "market": "KOSPI",
+      "price": 91800,
+      "volume_ratio": 2.38,
+      "price_change_pct": 14.75,
+      "score": 9.76
+    },
+    {
+      "code": "018260",
+      "name": "삼성에스디에스",
+      "market": "KOSPI",
+      "price": 266500,
+      "volume_ratio": 3.86,
+      "price_change_pct": 11.27,
+      "score": 9.5
+    },
+    {
+      "code": "267250",
+      "name": "HD현대",
+      "market": "KOSPI",
+      "price": 147100,
+      "volume_ratio": 2.41,
+      "price_change_pct": 13.59,
+      "score": 9.2
+    },
+    {
+      "code": "032190",
+      "name": "다우데이타",
+      "market": "KOSDAQ",
+      "price": 18410,
+      "volume_ratio": 3.88,
+      "price_change_pct": 10.24,
+      "score": 9.0
+    },
+    {
+      "code": "001040",
+      "name": "CJ",
+      "market": "KOSPI",
+      "price": 141700,
+      "volume_ratio": 2.76,
+      "price_change_pct": 11.31,
+      "score": 8.42
+    },
+    {
+      "code": "078160",
+      "name": "메디포스트",
+      "market": "KOSDAQ",
+      "price": 10560,
+      "volume_ratio": 3.05,
+      "price_change_pct": 8.87,
+      "score": 7.48
+    },
+    {
+      "code": "368770",
+      "name": "파이버프로",
+      "market": "KOSDAQ",
+      "price": 12840,
+      "volume_ratio": 4.44,
+      "price_change_pct": 5.51,
+      "score": 7.19
+    },
+    {
+      "code": "003550",
+      "name": "LG",
+      "market": "KOSPI",
+      "price": 104600,
+      "volume_ratio": 2.55,
+      "price_change_pct": 8.51,
+      "score": 6.81
+    },
+    {
+      "code": "005850",
+      "name": "에스엘",
+      "market": "KOSPI",
+      "price": 44700,
+      "volume_ratio": 2.15,
+      "price_change_pct": 9.02,
+      "score": 6.66
+    },
+    {
+      "code": "004800",
+      "name": "효성",
+      "market": "KOSPI",
+      "price": 150900,
+      "volume_ratio": 3.29,
+      "price_change_pct": 6.57,
+      "score": 6.57
     },
     {
       "code": "356680",
       "name": "엑스게이트",
       "market": "KOSDAQ",
-      "price": 31650,
-      "volume_ratio": 5.66,
-      "price_change_pct": 22.44,
-      "score": 16.88
+      "price": 34000,
+      "volume_ratio": 2.83,
+      "price_change_pct": 7.42,
+      "score": 6.54
     },
     {
-      "code": "089970",
-      "name": "브이엠",
-      "market": "KOSDAQ",
-      "price": 42100,
-      "volume_ratio": 3.92,
-      "price_change_pct": 7.12,
-      "score": 7.48
+      "code": "022100",
+      "name": "포스코DX",
+      "market": "KOSPI",
+      "price": 24550,
+      "volume_ratio": 2.43,
+      "price_change_pct": 6.74,
+      "score": 5.8
     },
     {
-      "code": "236200",
-      "name": "슈프리마",
-      "market": "KOSDAQ",
-      "price": 60800,
-      "volume_ratio": 4.01,
-      "price_change_pct": 4.65,
-      "score": 6.33
-    },
-    {
-      "code": "092870",
-      "name": "엑시콘",
-      "market": "KOSDAQ",
-      "price": 65900,
-      "volume_ratio": 2.68,
-      "price_change_pct": 5.27,
-      "score": 5.32
+      "code": "005440",
+      "name": "현대지에프홀딩스",
+      "market": "KOSPI",
+      "price": 11420,
+      "volume_ratio": 2.14,
+      "price_change_pct": 7.23,
+      "score": 5.76
     }
   ],
   "value_results": [],
@@ -95,123 +239,104 @@
       "code": "950160",
       "name": "코오롱티슈진",
       "market": "KOSDAQ",
-      "price": 13040,
-      "volume_ratio": 4.25,
-      "price_change_pct": -16.2,
-      "score": 12.35
+      "price": 8880,
+      "volume_ratio": 3.22,
+      "price_change_pct": -31.9,
+      "score": 19.17
     },
     {
-      "code": "456010",
-      "name": "아이씨티케이",
+      "code": "226950",
+      "name": "올릭스",
       "market": "KOSDAQ",
-      "price": 33700,
-      "volume_ratio": 6.63,
-      "price_change_pct": -6.39,
-      "score": 9.83
-    },
-    {
-      "code": "064400",
-      "name": "LG씨엔에스",
-      "market": "KOSPI",
-      "price": 84800,
-      "volume_ratio": 5.03,
-      "price_change_pct": -8.82,
-      "score": 9.44
-    },
-    {
-      "code": "277810",
-      "name": "레인보우로보틱스",
-      "market": "KOSDAQ",
-      "price": 513000,
-      "volume_ratio": 2.52,
-      "price_change_pct": -13.64,
-      "score": 9.34
-    },
-    {
-      "code": "290550",
-      "name": "디케이티",
-      "market": "KOSDAQ",
-      "price": 30700,
-      "volume_ratio": 2.05,
-      "price_change_pct": -14.25,
-      "score": 9.17
-    },
-    {
-      "code": "124500",
-      "name": "아이티센글로벌",
-      "market": "KOSDAQ",
-      "price": 21450,
-      "volume_ratio": 3.6,
-      "price_change_pct": -7.34,
-      "score": 7.27
-    },
-    {
-      "code": "050890",
-      "name": "쏠리드",
-      "market": "KOSDAQ",
-      "price": 9470,
-      "volume_ratio": 2.96,
-      "price_change_pct": -8.59,
-      "score": 7.26
-    },
-    {
-      "code": "001440",
-      "name": "대한전선",
-      "market": "KOSPI",
-      "price": 21650,
-      "volume_ratio": 2.27,
-      "price_change_pct": -9.22,
-      "score": 6.88
-    },
-    {
-      "code": "267260",
-      "name": "HD현대일렉트릭",
-      "market": "KOSPI",
-      "price": 548000,
-      "volume_ratio": 2.29,
-      "price_change_pct": -9.12,
-      "score": 6.85
-    },
-    {
-      "code": "377300",
-      "name": "카카오페이",
-      "market": "KOSPI",
-      "price": 33850,
-      "volume_ratio": 2.27,
-      "price_change_pct": -6.62,
-      "score": 5.58
-    },
-    {
-      "code": "052690",
-      "name": "한전기술",
-      "market": "KOSPI",
-      "price": 77700,
-      "volume_ratio": 2.42,
-      "price_change_pct": -5.59,
-      "score": 5.21
-    },
-    {
-      "code": "030520",
-      "name": "한컴",
-      "market": "KOSDAQ",
-      "price": 17440,
-      "volume_ratio": 3.32,
-      "price_change_pct": -3.43,
-      "score": 5.04
-    },
-    {
-      "code": "211050",
-      "name": "인카금융서비스",
-      "market": "KOSDAQ",
-      "price": 10160,
-      "volume_ratio": 2.18,
-      "price_change_pct": -3.79,
-      "score": 4.08
+      "price": 103100,
+      "volume_ratio": 2.16,
+      "price_change_pct": -6.27,
+      "score": 5.3
     }
   ],
-  "presurge_today_candidates": [],
-  "presurge_signal": [],
-  "presurge_volume_explosion": [],
-  "presurge_breakout_imminent": [],
-  "presurge_ai_recommended": []
+  "presurge_today_candidates": [
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 62600,
+      "price_change_pct": 2.96,
+      "volume_ratio": 7.85,
+      "value_ratio": 8.91,
+      "volatility_ratio": 2.29,
+      "pct_from_high": 6.15,
+      "supply_demand_score": 0.0,
+      "composite_score": 39.89,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_signal": [
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 62600,
+      "price_change_pct": 2.96,
+      "volume_ratio": 7.85,
+      "value_ratio": 8.91,
+      "volatility_ratio": 2.29,
+      "pct_from_high": 6.15,
+      "supply_demand_score": 0.0,
+      "composite_score": 39.89,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_volume_explosion": [
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 62600,
+      "price_change_pct": 2.96,
+      "volume_ratio": 7.85,
+      "value_ratio": 8.91,
+      "volatility_ratio": 2.29,
+      "pct_from_high": 6.15,
+      "supply_demand_score": 0.0,
+      "composite_score": 39.89,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_breakout_imminent": [
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 62600,
+      "price_change_pct": 2.96,
+      "volume_ratio": 7.85,
+      "value_ratio": 8.91,
+      "volatility_ratio": 2.29,
+      "pct_from_high": 6.15,
+      "supply_demand_score": 0.0,
+      "composite_score": 39.89,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_ai_recommended": [
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 62600,
+      "price_change_pct": 2.96,
+      "volume_ratio": 7.85,
+      "value_ratio": 8.91,
+      "volatility_ratio": 2.29,
+      "pct_from_high": 6.15,
+      "supply_demand_score": 0.0,
+      "composite_score": 39.89,
+      "ai_score": 0.0
+    }
+  ]
 }

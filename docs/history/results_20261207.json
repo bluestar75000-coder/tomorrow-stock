@@ -1,0 +1,342 @@
+{
+  "generated_at": "2026-12-07 20:50:10",
+  "scanned_count": 400,
+  "momentum_conditions": {
+    "volume_surge_ratio": 2.0,
+    "price_change_min_pct": 3.0
+  },
+  "value_conditions": {
+    "volume_ratio_min": 1.5,
+    "per_max_default": 10.0,
+    "per_max_growth": 20.0,
+    "top_n_per_sector": 2,
+    "growth_sector_keywords": [
+      "반도체",
+      "전자",
+      "IT",
+      "소프트웨어",
+      "인터넷",
+      "게임",
+      "바이오",
+      "제약",
+      "생물",
+      "2차전지",
+      "전지",
+      "로봇",
+      "통신장비",
+      "우주항공"
+    ]
+  },
+  "crash_conditions": {
+    "volume_surge_ratio": 2.0,
+    "price_drop_min_pct": 3.0
+  },
+  "presurge_conditions": {
+    "price_change_max_pct": 3.0,
+    "volume_ratio_min": 1.5,
+    "value_ratio_min": 1.5,
+    "volatility_ratio_range": [
+      1.2,
+      3.0
+    ],
+    "high_proximity_max_pct": 10.0,
+    "note": "AI 추천 종목은 실제 ML 모델이 아니라 정규화된 지표의 가중합(규칙 기반) 점수입니다. 백테스트 결과 당일/익일 단타보다 3~5일 관점에서 유효했습니다."
+  },
+  "momentum_results": [
+    {
+      "code": "053300",
+      "name": "한국정보인증",
+      "market": "KOSDAQ",
+      "price": 10940,
+      "volume_ratio": 26.66,
+      "price_change_pct": 29.93,
+      "score": 41.62
+    },
+    {
+      "code": "052400",
+      "name": "코나아이",
+      "market": "KOSDAQ",
+      "price": 28850,
+      "volume_ratio": 10.65,
+      "price_change_pct": 16.1,
+      "score": 18.7
+    },
+    {
+      "code": "003380",
+      "name": "하림지주",
+      "market": "KOSDAQ",
+      "price": 12870,
+      "volume_ratio": 5.29,
+      "price_change_pct": 15.12,
+      "score": 12.85
+    },
+    {
+      "code": "012630",
+      "name": "HDC",
+      "market": "KOSPI",
+      "price": 23350,
+      "volume_ratio": 4.15,
+      "price_change_pct": 14.18,
+      "score": 11.25
+    },
+    {
+      "code": "456010",
+      "name": "아이씨티케이",
+      "market": "KOSDAQ",
+      "price": 39500,
+      "volume_ratio": 2.25,
+      "price_change_pct": 17.21,
+      "score": 10.85
+    },
+    {
+      "code": "004990",
+      "name": "롯데지주",
+      "market": "KOSPI",
+      "price": 25900,
+      "volume_ratio": 2.58,
+      "price_change_pct": 16.14,
+      "score": 10.65
+    },
+    {
+      "code": "030520",
+      "name": "한컴",
+      "market": "KOSDAQ",
+      "price": 19040,
+      "volume_ratio": 5.27,
+      "price_change_pct": 9.17,
+      "score": 9.86
+    },
+    {
+      "code": "010130",
+      "name": "고려아연",
+      "market": "KOSPI",
+      "price": 1020000,
+      "volume_ratio": 3.5,
+      "price_change_pct": 12.58,
+      "score": 9.79
+    },
+    {
+      "code": "078930",
+      "name": "GS",
+      "market": "KOSPI",
+      "price": 91800,
+      "volume_ratio": 2.38,
+      "price_change_pct": 14.75,
+      "score": 9.76
+    },
+    {
+      "code": "018260",
+      "name": "삼성에스디에스",
+      "market": "KOSPI",
+      "price": 266500,
+      "volume_ratio": 3.86,
+      "price_change_pct": 11.27,
+      "score": 9.5
+    },
+    {
+      "code": "267250",
+      "name": "HD현대",
+      "market": "KOSPI",
+      "price": 147100,
+      "volume_ratio": 2.41,
+      "price_change_pct": 13.59,
+      "score": 9.2
+    },
+    {
+      "code": "032190",
+      "name": "다우데이타",
+      "market": "KOSDAQ",
+      "price": 18410,
+      "volume_ratio": 3.88,
+      "price_change_pct": 10.24,
+      "score": 9.0
+    },
+    {
+      "code": "001040",
+      "name": "CJ",
+      "market": "KOSPI",
+      "price": 141700,
+      "volume_ratio": 2.76,
+      "price_change_pct": 11.31,
+      "score": 8.42
+    },
+    {
+      "code": "078160",
+      "name": "메디포스트",
+      "market": "KOSDAQ",
+      "price": 10560,
+      "volume_ratio": 3.05,
+      "price_change_pct": 8.87,
+      "score": 7.48
+    },
+    {
+      "code": "368770",
+      "name": "파이버프로",
+      "market": "KOSDAQ",
+      "price": 12840,
+      "volume_ratio": 4.44,
+      "price_change_pct": 5.51,
+      "score": 7.19
+    },
+    {
+      "code": "003550",
+      "name": "LG",
+      "market": "KOSPI",
+      "price": 104600,
+      "volume_ratio": 2.55,
+      "price_change_pct": 8.51,
+      "score": 6.81
+    },
+    {
+      "code": "005850",
+      "name": "에스엘",
+      "market": "KOSPI",
+      "price": 44700,
+      "volume_ratio": 2.15,
+      "price_change_pct": 9.02,
+      "score": 6.66
+    },
+    {
+      "code": "004800",
+      "name": "효성",
+      "market": "KOSPI",
+      "price": 150900,
+      "volume_ratio": 3.29,
+      "price_change_pct": 6.57,
+      "score": 6.57
+    },
+    {
+      "code": "356680",
+      "name": "엑스게이트",
+      "market": "KOSDAQ",
+      "price": 34000,
+      "volume_ratio": 2.83,
+      "price_change_pct": 7.42,
+      "score": 6.54
+    },
+    {
+      "code": "022100",
+      "name": "포스코DX",
+      "market": "KOSPI",
+      "price": 24550,
+      "volume_ratio": 2.43,
+      "price_change_pct": 6.74,
+      "score": 5.8
+    },
+    {
+      "code": "005440",
+      "name": "현대지에프홀딩스",
+      "market": "KOSPI",
+      "price": 11420,
+      "volume_ratio": 2.14,
+      "price_change_pct": 7.23,
+      "score": 5.76
+    }
+  ],
+  "value_results": [],
+  "crash_results": [
+    {
+      "code": "950160",
+      "name": "코오롱티슈진",
+      "market": "KOSDAQ",
+      "price": 8880,
+      "volume_ratio": 3.22,
+      "price_change_pct": -31.9,
+      "score": 19.17
+    },
+    {
+      "code": "226950",
+      "name": "올릭스",
+      "market": "KOSDAQ",
+      "price": 103100,
+      "volume_ratio": 2.16,
+      "price_change_pct": -6.27,
+      "score": 5.3
+    }
+  ],
+  "presurge_today_candidates": [
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 62600,
+      "price_change_pct": 2.96,
+      "volume_ratio": 7.85,
+      "value_ratio": 8.91,
+      "volatility_ratio": 2.29,
+      "pct_from_high": 6.15,
+      "supply_demand_score": 0.0,
+      "composite_score": 39.89,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_signal": [
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 62600,
+      "price_change_pct": 2.96,
+      "volume_ratio": 7.85,
+      "value_ratio": 8.91,
+      "volatility_ratio": 2.29,
+      "pct_from_high": 6.15,
+      "supply_demand_score": 0.0,
+      "composite_score": 39.89,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_volume_explosion": [
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 62600,
+      "price_change_pct": 2.96,
+      "volume_ratio": 7.85,
+      "value_ratio": 8.91,
+      "volatility_ratio": 2.29,
+      "pct_from_high": 6.15,
+      "supply_demand_score": 0.0,
+      "composite_score": 39.89,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_breakout_imminent": [
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 62600,
+      "price_change_pct": 2.96,
+      "volume_ratio": 7.85,
+      "value_ratio": 8.91,
+      "volatility_ratio": 2.29,
+      "pct_from_high": 6.15,
+      "supply_demand_score": 0.0,
+      "composite_score": 39.89,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_ai_recommended": [
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 62600,
+      "price_change_pct": 2.96,
+      "volume_ratio": 7.85,
+      "value_ratio": 8.91,
+      "volatility_ratio": 2.29,
+      "pct_from_high": 6.15,
+      "supply_demand_score": 0.0,
+      "composite_score": 39.89,
+      "ai_score": 0.0
+    }
+  ]
+}

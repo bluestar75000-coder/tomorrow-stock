@@ -1,0 +1,6 @@
+﻿code,name,market,sector,price,price_change_pct,volume_ratio,value_ratio,volatility_ratio,pct_from_high,supply_demand_score,composite_score,ai_score
+004800,효성,KOSPI,,153000,1.39,3.89,4.58,1.72,9.68,0.0,20.16,18.3
+415640,KB발해인프라,KOSPI,,10240,1.29,8.09,8.33,2.25,6.91,0.0,38.47,32.9
+030520,한컴,KOSDAQ,우량기업부,19200,0.84,2.29,2.62,1.65,1.54,0.0,21.13,28.8
+053300,한국정보인증,KOSDAQ,우량기업부,11030,0.82,13.5,15.77,1.83,7.47,0.0,64.05,65.1
+078160,메디포스트,KOSDAQ,벤처기업부,10580,0.19,1.69,2.01,1.28,1.03,0.0,18.86,20.0

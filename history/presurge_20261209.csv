@@ -1,0 +1,4 @@
+﻿code,name,market,sector,price,price_change_pct,volume_ratio,value_ratio,volatility_ratio,pct_from_high,supply_demand_score,composite_score,ai_score
+086280,현대글로비스,KOSPI,,220000,2.8,2.31,2.5,1.58,2.65,0.0,19.75,35.3
+395400,SK리츠,KOSPI,,5040,2.02,1.85,1.92,1.77,7.52,0.0,12.98,14.4
+030520,한컴,KOSDAQ,우량기업부,19590,2.03,3.4,3.89,1.57,8.88,0.0,18.47,50.0

@@ -1,0 +1,348 @@
+{
+  "generated_at": "2026-12-09 22:30:08",
+  "scanned_count": 400,
+  "momentum_conditions": {
+    "volume_surge_ratio": 2.0,
+    "price_change_min_pct": 3.0
+  },
+  "value_conditions": {
+    "volume_ratio_min": 1.5,
+    "per_max_default": 10.0,
+    "per_max_growth": 20.0,
+    "top_n_per_sector": 2,
+    "growth_sector_keywords": [
+      "반도체",
+      "전자",
+      "IT",
+      "소프트웨어",
+      "인터넷",
+      "게임",
+      "바이오",
+      "제약",
+      "생물",
+      "2차전지",
+      "전지",
+      "로봇",
+      "통신장비",
+      "우주항공"
+    ]
+  },
+  "crash_conditions": {
+    "volume_surge_ratio": 2.0,
+    "price_drop_min_pct": 3.0
+  },
+  "presurge_conditions": {
+    "price_change_max_pct": 3.0,
+    "volume_ratio_min": 1.5,
+    "value_ratio_min": 1.5,
+    "volatility_ratio_range": [
+      1.2,
+      3.0
+    ],
+    "high_proximity_max_pct": 10.0,
+    "note": "AI 추천 종목은 실제 ML 모델이 아니라 정규화된 지표의 가중합(규칙 기반) 점수입니다. 백테스트 결과 당일/익일 단타보다 3~5일 관점에서 유효했습니다."
+  },
+  "momentum_results": [
+    {
+      "code": "950160",
+      "name": "코오롱티슈진",
+      "market": "KOSDAQ",
+      "price": 10190,
+      "volume_ratio": 19.88,
+      "price_change_pct": 16.72,
+      "score": 28.25
+    },
+    {
+      "code": "012330",
+      "name": "현대모비스",
+      "market": "KOSPI",
+      "price": 378000,
+      "volume_ratio": 2.97,
+      "price_change_pct": 9.57,
+      "score": 7.75
+    },
+    {
+      "code": "060720",
+      "name": "KH바텍",
+      "market": "KOSDAQ",
+      "price": 16910,
+      "volume_ratio": 3.29,
+      "price_change_pct": 7.78,
+      "score": 7.18
+    },
+    {
+      "code": "466100",
+      "name": "클로봇",
+      "market": "KOSDAQ",
+      "price": 26000,
+      "volume_ratio": 2.64,
+      "price_change_pct": 6.56,
+      "score": 5.92
+    },
+    {
+      "code": "052020",
+      "name": "에스티큐브",
+      "market": "KOSDAQ",
+      "price": 7560,
+      "volume_ratio": 2.26,
+      "price_change_pct": 6.18,
+      "score": 5.35
+    }
+  ],
+  "value_results": [],
+  "crash_results": [
+    {
+      "code": "347850",
+      "name": "디앤디파마텍",
+      "market": "KOSDAQ",
+      "price": 33900,
+      "volume_ratio": 3.04,
+      "price_change_pct": -13.96,
+      "score": 10.02
+    },
+    {
+      "code": "065350",
+      "name": "신성델타테크",
+      "market": "KOSDAQ",
+      "price": 38200,
+      "volume_ratio": 2.19,
+      "price_change_pct": -8.72,
+      "score": 6.55
+    }
+  ],
+  "presurge_today_candidates": [
+    {
+      "code": "086280",
+      "name": "현대글로비스",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 220000,
+      "price_change_pct": 2.8,
+      "volume_ratio": 2.31,
+      "value_ratio": 2.5,
+      "volatility_ratio": 1.58,
+      "pct_from_high": 2.65,
+      "supply_demand_score": 0.0,
+      "composite_score": 19.75,
+      "ai_score": 35.3
+    },
+    {
+      "code": "030520",
+      "name": "한컴",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 19590,
+      "price_change_pct": 2.03,
+      "volume_ratio": 3.4,
+      "value_ratio": 3.89,
+      "volatility_ratio": 1.57,
+      "pct_from_high": 8.88,
+      "supply_demand_score": 0.0,
+      "composite_score": 18.47,
+      "ai_score": 50.0
+    },
+    {
+      "code": "395400",
+      "name": "SK리츠",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 5040,
+      "price_change_pct": 2.02,
+      "volume_ratio": 1.85,
+      "value_ratio": 1.92,
+      "volatility_ratio": 1.77,
+      "pct_from_high": 7.52,
+      "supply_demand_score": 0.0,
+      "composite_score": 12.98,
+      "ai_score": 14.4
+    }
+  ],
+  "presurge_signal": [
+    {
+      "code": "086280",
+      "name": "현대글로비스",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 220000,
+      "price_change_pct": 2.8,
+      "volume_ratio": 2.31,
+      "value_ratio": 2.5,
+      "volatility_ratio": 1.58,
+      "pct_from_high": 2.65,
+      "supply_demand_score": 0.0,
+      "composite_score": 19.75,
+      "ai_score": 35.3
+    },
+    {
+      "code": "395400",
+      "name": "SK리츠",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 5040,
+      "price_change_pct": 2.02,
+      "volume_ratio": 1.85,
+      "value_ratio": 1.92,
+      "volatility_ratio": 1.77,
+      "pct_from_high": 7.52,
+      "supply_demand_score": 0.0,
+      "composite_score": 12.98,
+      "ai_score": 14.4
+    },
+    {
+      "code": "030520",
+      "name": "한컴",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 19590,
+      "price_change_pct": 2.03,
+      "volume_ratio": 3.4,
+      "value_ratio": 3.89,
+      "volatility_ratio": 1.57,
+      "pct_from_high": 8.88,
+      "supply_demand_score": 0.0,
+      "composite_score": 18.47,
+      "ai_score": 50.0
+    }
+  ],
+  "presurge_volume_explosion": [
+    {
+      "code": "030520",
+      "name": "한컴",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 19590,
+      "price_change_pct": 2.03,
+      "volume_ratio": 3.4,
+      "value_ratio": 3.89,
+      "volatility_ratio": 1.57,
+      "pct_from_high": 8.88,
+      "supply_demand_score": 0.0,
+      "composite_score": 18.47,
+      "ai_score": 50.0
+    },
+    {
+      "code": "086280",
+      "name": "현대글로비스",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 220000,
+      "price_change_pct": 2.8,
+      "volume_ratio": 2.31,
+      "value_ratio": 2.5,
+      "volatility_ratio": 1.58,
+      "pct_from_high": 2.65,
+      "supply_demand_score": 0.0,
+      "composite_score": 19.75,
+      "ai_score": 35.3
+    },
+    {
+      "code": "395400",
+      "name": "SK리츠",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 5040,
+      "price_change_pct": 2.02,
+      "volume_ratio": 1.85,
+      "value_ratio": 1.92,
+      "volatility_ratio": 1.77,
+      "pct_from_high": 7.52,
+      "supply_demand_score": 0.0,
+      "composite_score": 12.98,
+      "ai_score": 14.4
+    }
+  ],
+  "presurge_breakout_imminent": [
+    {
+      "code": "086280",
+      "name": "현대글로비스",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 220000,
+      "price_change_pct": 2.8,
+      "volume_ratio": 2.31,
+      "value_ratio": 2.5,
+      "volatility_ratio": 1.58,
+      "pct_from_high": 2.65,
+      "supply_demand_score": 0.0,
+      "composite_score": 19.75,
+      "ai_score": 35.3
+    },
+    {
+      "code": "395400",
+      "name": "SK리츠",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 5040,
+      "price_change_pct": 2.02,
+      "volume_ratio": 1.85,
+      "value_ratio": 1.92,
+      "volatility_ratio": 1.77,
+      "pct_from_high": 7.52,
+      "supply_demand_score": 0.0,
+      "composite_score": 12.98,
+      "ai_score": 14.4
+    },
+    {
+      "code": "030520",
+      "name": "한컴",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 19590,
+      "price_change_pct": 2.03,
+      "volume_ratio": 3.4,
+      "value_ratio": 3.89,
+      "volatility_ratio": 1.57,
+      "pct_from_high": 8.88,
+      "supply_demand_score": 0.0,
+      "composite_score": 18.47,
+      "ai_score": 50.0
+    }
+  ],
+  "presurge_ai_recommended": [
+    {
+      "code": "030520",
+      "name": "한컴",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 19590,
+      "price_change_pct": 2.03,
+      "volume_ratio": 3.4,
+      "value_ratio": 3.89,
+      "volatility_ratio": 1.57,
+      "pct_from_high": 8.88,
+      "supply_demand_score": 0.0,
+      "composite_score": 18.47,
+      "ai_score": 50.0
+    },
+    {
+      "code": "086280",
+      "name": "현대글로비스",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 220000,
+      "price_change_pct": 2.8,
+      "volume_ratio": 2.31,
+      "value_ratio": 2.5,
+      "volatility_ratio": 1.58,
+      "pct_from_high": 2.65,
+      "supply_demand_score": 0.0,
+      "composite_score": 19.75,
+      "ai_score": 35.3
+    },
+    {
+      "code": "395400",
+      "name": "SK리츠",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 5040,
+      "price_change_pct": 2.02,
+      "volume_ratio": 1.85,
+      "value_ratio": 1.92,
+      "volatility_ratio": 1.77,
+      "pct_from_high": 7.52,
+      "supply_demand_score": 0.0,
+      "composite_score": 12.98,
+      "ai_score": 14.4
+    }
+  ]
+}

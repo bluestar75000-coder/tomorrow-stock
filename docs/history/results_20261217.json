@@ -1,0 +1,181 @@
+{
+  "generated_at": "2026-12-17 14:26:03",
+  "scanned_count": 400,
+  "momentum_conditions": {
+    "volume_surge_ratio": 2.0,
+    "price_change_min_pct": 3.0
+  },
+  "value_conditions": {
+    "volume_ratio_min": 1.5,
+    "per_max_default": 10.0,
+    "per_max_growth": 20.0,
+    "top_n_per_sector": 2,
+    "growth_sector_keywords": [
+      "반도체",
+      "전자",
+      "IT",
+      "소프트웨어",
+      "인터넷",
+      "게임",
+      "바이오",
+      "제약",
+      "생물",
+      "2차전지",
+      "전지",
+      "로봇",
+      "통신장비",
+      "우주항공"
+    ]
+  },
+  "crash_conditions": {
+    "volume_surge_ratio": 2.0,
+    "price_drop_min_pct": 3.0
+  },
+  "presurge_conditions": {
+    "price_change_max_pct": 3.0,
+    "volume_ratio_min": 1.5,
+    "value_ratio_min": 1.5,
+    "volatility_ratio_range": [
+      1.2,
+      3.0
+    ],
+    "high_proximity_max_pct": 10.0,
+    "note": "AI 추천 종목은 실제 ML 모델이 아니라 정규화된 지표의 가중합(규칙 기반) 점수입니다. 백테스트 결과 당일/익일 단타보다 3~5일 관점에서 유효했습니다."
+  },
+  "momentum_results": [
+    {
+      "code": "059090",
+      "name": "미코",
+      "market": "KOSDAQ",
+      "price": 25400,
+      "volume_ratio": 7.33,
+      "price_change_pct": 14.93,
+      "score": 14.79
+    },
+    {
+      "code": "025770",
+      "name": "한국정보통신",
+      "market": "KOSDAQ",
+      "price": 11750,
+      "volume_ratio": 4.51,
+      "price_change_pct": 15.76,
+      "score": 12.39
+    },
+    {
+      "code": "122640",
+      "name": "예스티",
+      "market": "KOSDAQ",
+      "price": 30900,
+      "volume_ratio": 2.98,
+      "price_change_pct": 18.16,
+      "score": 12.06
+    },
+    {
+      "code": "001450",
+      "name": "현대해상",
+      "market": "KOSPI",
+      "price": 44650,
+      "volume_ratio": 3.3,
+      "price_change_pct": 14.93,
+      "score": 10.77
+    },
+    {
+      "code": "053610",
+      "name": "프로텍",
+      "market": "KOSDAQ",
+      "price": 82000,
+      "volume_ratio": 4.12,
+      "price_change_pct": 12.18,
+      "score": 10.2
+    },
+    {
+      "code": "183300",
+      "name": "코미코",
+      "market": "KOSDAQ",
+      "price": 17050,
+      "volume_ratio": 5.09,
+      "price_change_pct": 7.71,
+      "score": 8.95
+    },
+    {
+      "code": "092870",
+      "name": "엑시콘",
+      "market": "KOSDAQ",
+      "price": 71700,
+      "volume_ratio": 2.04,
+      "price_change_pct": 12.56,
+      "score": 8.32
+    },
+    {
+      "code": "490470",
+      "name": "세미파이브",
+      "market": "KOSDAQ",
+      "price": 18300,
+      "volume_ratio": 2.94,
+      "price_change_pct": 8.16,
+      "score": 7.01
+    },
+    {
+      "code": "232140",
+      "name": "와이씨",
+      "market": "KOSDAQ",
+      "price": 17220,
+      "volume_ratio": 2.18,
+      "price_change_pct": 6.89,
+      "score": 5.63
+    },
+    {
+      "code": "088350",
+      "name": "한화생명",
+      "market": "KOSPI",
+      "price": 3880,
+      "volume_ratio": 3.25,
+      "price_change_pct": 4.72,
+      "score": 5.61
+    },
+    {
+      "code": "027360",
+      "name": "아주IB투자",
+      "market": "KOSDAQ",
+      "price": 4140,
+      "volume_ratio": 2.87,
+      "price_change_pct": 3.63,
+      "score": 4.68
+    }
+  ],
+  "value_results": [],
+  "crash_results": [
+    {
+      "code": "263750",
+      "name": "펄어비스",
+      "market": "KOSDAQ",
+      "price": 28500,
+      "volume_ratio": 4.37,
+      "price_change_pct": -13.77,
+      "score": 11.25
+    },
+    {
+      "code": "448900",
+      "name": "한국피아이엠",
+      "market": "KOSDAQ",
+      "price": 92700,
+      "volume_ratio": 2.87,
+      "price_change_pct": -4.63,
+      "score": 5.18
+    },
+    {
+      "code": "377300",
+      "name": "카카오페이",
+      "market": "KOSPI",
+      "price": 33750,
+      "volume_ratio": 2.03,
+      "price_change_pct": -5.46,
+      "score": 4.77
+    }
+  ],
+  "presurge_today_candidates": [],
+  "presurge_signal": [],
+  "presurge_volume_explosion": [],
+  "presurge_breakout_imminent": [],
+  "presurge_ai_recommended": []
+}

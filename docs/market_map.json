@@ -4,85 +4,85 @@
       "code": "005930",
       "name": "삼성전자",
       "market": "KOSPI",
-      "price": 180800,
-      "change_pct": 3.43,
-      "marcap": 1046483870832000.0
+      "price": 177800,
+      "change_pct": -1.66,
+      "marcap": 1041222220084800.0
     },
     {
       "code": "000660",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "price": 1245000,
-      "change_pct": 5.6,
-      "marcap": 865122089832000.0
+      "price": 1224000,
+      "change_pct": -1.69,
+      "marcap": 865828888925000.0
     },
     {
       "code": "005935",
       "name": "삼성전자우",
       "market": "KOSPI",
-      "price": 154100,
-      "change_pct": 4.33,
+      "price": 151700,
+      "change_pct": -1.56,
       "marcap": 122361608457500.0
     },
     {
       "code": "402340",
       "name": "SK스퀘어",
       "market": "KOSPI",
-      "price": 734000,
-      "change_pct": 3.97,
-      "marcap": 95249126556000.0
+      "price": 713000,
+      "change_pct": -2.86,
+      "marcap": 93929886576000.0
     },
     {
       "code": "373220",
       "name": "LG에너지솔루션",
       "market": "KOSPI",
-      "price": 360000,
-      "change_pct": 0.7,
-      "marcap": 83889000000000.0
+      "price": 351500,
+      "change_pct": -2.36,
+      "marcap": 82485000000000.0
     },
     {
       "code": "009150",
       "name": "삼성전기",
       "market": "KOSPI",
-      "price": 994000,
-      "change_pct": 4.19,
-      "marcap": 72901047296000.0
+      "price": 980000,
+      "change_pct": -1.41,
+      "marcap": 72975740992000.0
     },
     {
       "code": "207940",
       "name": "삼성바이오로직스",
       "market": "KOSPI",
-      "price": 1404000,
-      "change_pct": 0.21,
-      "marcap": 68228136155000.0
+      "price": 1381000,
+      "change_pct": -1.64,
+      "marcap": 66868429527000.0
     },
     {
       "code": "005380",
       "name": "현대차",
       "market": "KOSPI",
-      "price": 266500,
-      "change_pct": 0.38,
-      "marcap": 53918620380000.0
+      "price": 274500,
+      "change_pct": 3.0,
+      "marcap": 55444619070000.0
     },
     {
       "code": "032830",
       "name": "삼성생명",
       "market": "KOSPI",
-      "price": 263500,
-      "change_pct": 6.46,
-      "marcap": 52400000000000.0
+      "price": 265000,
+      "change_pct": 0.57,
+      "marcap": 52900000000000.0
     },
     {
       "code": "068270",
       "name": "셀트리온",
       "market": "KOSPI",
-      "price": 213500,
-      "change_pct": 0.71,
-      "marcap": 49559581851500.0
+      "price": 211000,
+      "change_pct": -1.17,
+      "marcap": 49095323473500.0
     }
   ],
   "top_foreign": [],
   "foreign_note": "외국인 보유비중 데이터를 가져오지 못했습니다 (KRX 로그인 정보 확인 필요).",
   "foreign_universe_size": 200,
-  "generated_at": "2026-12-17 14:26:50"
+  "generated_at": "2026-12-18 13:57:45"
 }

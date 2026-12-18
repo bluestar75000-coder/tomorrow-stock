@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 14:26:03",
+  "generated_at": "2026-12-18 13:57:06",
   "scanned_count": 400,
   "momentum_conditions": {
     "volume_surge_ratio": 2.0,
@@ -44,138 +44,181 @@
   },
   "momentum_results": [
     {
-      "code": "059090",
-      "name": "미코",
+      "code": "032190",
+      "name": "다우데이타",
       "market": "KOSDAQ",
-      "price": 25400,
-      "volume_ratio": 7.33,
-      "price_change_pct": 14.93,
-      "score": 14.79
+      "price": 24750,
+      "volume_ratio": 34.26,
+      "price_change_pct": 28.44,
+      "score": 48.48
     },
     {
-      "code": "025770",
-      "name": "한국정보통신",
+      "code": "023590",
+      "name": "다우기술",
+      "market": "KOSPI",
+      "price": 38700,
+      "volume_ratio": 8.37,
+      "price_change_pct": 4.45,
+      "score": 10.6
+    },
+    {
+      "code": "397030",
+      "name": "에이프릴바이오",
       "market": "KOSDAQ",
-      "price": 11750,
-      "volume_ratio": 4.51,
-      "price_change_pct": 15.76,
-      "score": 12.39
+      "price": 18690,
+      "volume_ratio": 2.79,
+      "price_change_pct": 13.96,
+      "score": 9.77
+    },
+    {
+      "code": "456160",
+      "name": "지투지바이오",
+      "market": "KOSDAQ",
+      "price": 59700,
+      "volume_ratio": 2.01,
+      "price_change_pct": 12.22,
+      "score": 8.12
+    },
+    {
+      "code": "192080",
+      "name": "더블유게임즈",
+      "market": "KOSPI",
+      "price": 63300,
+      "volume_ratio": 3.56,
+      "price_change_pct": 4.8,
+      "score": 5.96
+    },
+    {
+      "code": "329180",
+      "name": "HD현대중공업",
+      "market": "KOSPI",
+      "price": 279000,
+      "volume_ratio": 2.4,
+      "price_change_pct": 6.69,
+      "score": 5.75
+    },
+    {
+      "code": "012330",
+      "name": "현대모비스",
+      "market": "KOSPI",
+      "price": 415000,
+      "volume_ratio": 2.32,
+      "price_change_pct": 5.6,
+      "score": 5.12
+    },
+    {
+      "code": "204270",
+      "name": "제이앤티씨",
+      "market": "KOSDAQ",
+      "price": 22300,
+      "volume_ratio": 2.07,
+      "price_change_pct": 5.69,
+      "score": 4.91
+    },
+    {
+      "code": "039200",
+      "name": "오스코텍",
+      "market": "KOSDAQ",
+      "price": 32600,
+      "volume_ratio": 2.01,
+      "price_change_pct": 5.33,
+      "score": 4.67
     },
     {
       "code": "122640",
       "name": "예스티",
       "market": "KOSDAQ",
-      "price": 30900,
-      "volume_ratio": 2.98,
-      "price_change_pct": 18.16,
-      "score": 12.06
-    },
-    {
-      "code": "001450",
-      "name": "현대해상",
-      "market": "KOSPI",
-      "price": 44650,
-      "volume_ratio": 3.3,
-      "price_change_pct": 14.93,
-      "score": 10.77
-    },
-    {
-      "code": "053610",
-      "name": "프로텍",
-      "market": "KOSDAQ",
-      "price": 82000,
-      "volume_ratio": 4.12,
-      "price_change_pct": 12.18,
-      "score": 10.2
-    },
-    {
-      "code": "183300",
-      "name": "코미코",
-      "market": "KOSDAQ",
-      "price": 17050,
-      "volume_ratio": 5.09,
-      "price_change_pct": 7.71,
-      "score": 8.95
-    },
-    {
-      "code": "092870",
-      "name": "엑시콘",
-      "market": "KOSDAQ",
-      "price": 71700,
-      "volume_ratio": 2.04,
-      "price_change_pct": 12.56,
-      "score": 8.32
-    },
-    {
-      "code": "490470",
-      "name": "세미파이브",
-      "market": "KOSDAQ",
-      "price": 18300,
-      "volume_ratio": 2.94,
-      "price_change_pct": 8.16,
-      "score": 7.01
-    },
-    {
-      "code": "232140",
-      "name": "와이씨",
-      "market": "KOSDAQ",
-      "price": 17220,
-      "volume_ratio": 2.18,
-      "price_change_pct": 6.89,
-      "score": 5.63
-    },
-    {
-      "code": "088350",
-      "name": "한화생명",
-      "market": "KOSPI",
-      "price": 3880,
-      "volume_ratio": 3.25,
-      "price_change_pct": 4.72,
-      "score": 5.61
-    },
-    {
-      "code": "027360",
-      "name": "아주IB투자",
-      "market": "KOSDAQ",
-      "price": 4140,
-      "volume_ratio": 2.87,
-      "price_change_pct": 3.63,
-      "score": 4.68
+      "price": 32050,
+      "volume_ratio": 2.39,
+      "price_change_pct": 3.72,
+      "score": 4.25
     }
   ],
   "value_results": [],
-  "crash_results": [
+  "crash_results": [],
+  "presurge_today_candidates": [
     {
-      "code": "263750",
-      "name": "펄어비스",
+      "code": "340570",
+      "name": "티앤엘",
       "market": "KOSDAQ",
-      "price": 28500,
-      "volume_ratio": 4.37,
-      "price_change_pct": -13.77,
-      "score": 11.25
-    },
-    {
-      "code": "448900",
-      "name": "한국피아이엠",
-      "market": "KOSDAQ",
-      "price": 92700,
-      "volume_ratio": 2.87,
-      "price_change_pct": -4.63,
-      "score": 5.18
-    },
-    {
-      "code": "377300",
-      "name": "카카오페이",
-      "market": "KOSPI",
-      "price": 33750,
-      "volume_ratio": 2.03,
-      "price_change_pct": -5.46,
-      "score": 4.77
+      "sector": "우량기업부",
+      "price": 31150,
+      "price_change_pct": 2.81,
+      "volume_ratio": 1.88,
+      "value_ratio": 2.03,
+      "volatility_ratio": 1.45,
+      "pct_from_high": 2.04,
+      "supply_demand_score": 0.0,
+      "composite_score": 18.42,
+      "ai_score": 0.0
     }
   ],
-  "presurge_today_candidates": [],
-  "presurge_signal": [],
-  "presurge_volume_explosion": [],
-  "presurge_breakout_imminent": [],
-  "presurge_ai_recommended": []
+  "presurge_signal": [
+    {
+      "code": "340570",
+      "name": "티앤엘",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 31150,
+      "price_change_pct": 2.81,
+      "volume_ratio": 1.88,
+      "value_ratio": 2.03,
+      "volatility_ratio": 1.45,
+      "pct_from_high": 2.04,
+      "supply_demand_score": 0.0,
+      "composite_score": 18.42,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_volume_explosion": [
+    {
+      "code": "340570",
+      "name": "티앤엘",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 31150,
+      "price_change_pct": 2.81,
+      "volume_ratio": 1.88,
+      "value_ratio": 2.03,
+      "volatility_ratio": 1.45,
+      "pct_from_high": 2.04,
+      "supply_demand_score": 0.0,
+      "composite_score": 18.42,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_breakout_imminent": [
+    {
+      "code": "340570",
+      "name": "티앤엘",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 31150,
+      "price_change_pct": 2.81,
+      "volume_ratio": 1.88,
+      "value_ratio": 2.03,
+      "volatility_ratio": 1.45,
+      "pct_from_high": 2.04,
+      "supply_demand_score": 0.0,
+      "composite_score": 18.42,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_ai_recommended": [
+    {
+      "code": "340570",
+      "name": "티앤엘",
+      "market": "KOSDAQ",
+      "sector": "우량기업부",
+      "price": 31150,
+      "price_change_pct": 2.81,
+      "volume_ratio": 1.88,
+      "value_ratio": 2.03,
+      "volatility_ratio": 1.45,
+      "pct_from_high": 2.04,
+      "supply_demand_score": 0.0,
+      "composite_score": 18.42,
+      "ai_score": 0.0
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 15:05:19",
+  "generated_at": "2026-12-23 14:59:39",
   "scanned_count": 400,
   "momentum_conditions": {
     "volume_surge_ratio": 2.0,
@@ -44,75 +44,254 @@
   },
   "momentum_results": [
     {
-      "code": "0126Z0",
-      "name": "삼성에피스홀딩스",
-      "market": "KOSPI",
-      "price": 405500,
-      "volume_ratio": 5.5,
-      "price_change_pct": 14.23,
-      "score": 12.62
+      "code": "038500",
+      "name": "삼표시멘트",
+      "market": "KOSDAQ",
+      "price": 7180,
+      "volume_ratio": 19.57,
+      "price_change_pct": 22.32,
+      "score": 30.73
     },
     {
-      "code": "006040",
-      "name": "동원산업",
+      "code": "229640",
+      "name": "LS에코에너지",
       "market": "KOSPI",
-      "price": 38100,
-      "volume_ratio": 2.81,
-      "price_change_pct": 8.24,
-      "score": 6.93
+      "price": 51400,
+      "volume_ratio": 9.83,
+      "price_change_pct": 30.62,
+      "score": 25.14
+    },
+    {
+      "code": "127120",
+      "name": "제이에스링크",
+      "market": "KOSDAQ",
+      "price": 28500,
+      "volume_ratio": 4.2,
+      "price_change_pct": 25.55,
+      "score": 16.97
+    },
+    {
+      "code": "052690",
+      "name": "한전기술",
+      "market": "KOSPI",
+      "price": 88100,
+      "volume_ratio": 3.66,
+      "price_change_pct": 15.47,
+      "score": 11.39
+    },
+    {
+      "code": "047050",
+      "name": "포스코인터내셔널",
+      "market": "KOSPI",
+      "price": 55600,
+      "volume_ratio": 2.14,
+      "price_change_pct": 12.89,
+      "score": 8.59
+    },
+    {
+      "code": "010130",
+      "name": "고려아연",
+      "market": "KOSPI",
+      "price": 1088000,
+      "volume_ratio": 3.24,
+      "price_change_pct": 10.46,
+      "score": 8.47
+    },
+    {
+      "code": "475960",
+      "name": "토모큐브",
+      "market": "KOSDAQ",
+      "price": 43100,
+      "volume_ratio": 3.99,
+      "price_change_pct": 8.56,
+      "score": 8.28
+    },
+    {
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "market": "KOSPI",
+      "price": 57200,
+      "volume_ratio": 2.67,
+      "price_change_pct": 9.79,
+      "score": 7.56
+    },
+    {
+      "code": "140410",
+      "name": "메지온",
+      "market": "KOSDAQ",
+      "price": 73500,
+      "volume_ratio": 2.16,
+      "price_change_pct": 10.53,
+      "score": 7.42
+    },
+    {
+      "code": "000720",
+      "name": "현대건설",
+      "market": "KOSPI",
+      "price": 92000,
+      "volume_ratio": 2.56,
+      "price_change_pct": 9.65,
+      "score": 7.39
+    },
+    {
+      "code": "009520",
+      "name": "포스코엠텍",
+      "market": "KOSDAQ",
+      "price": 12060,
+      "volume_ratio": 5.06,
+      "price_change_pct": 4.42,
+      "score": 7.26
     },
     {
       "code": "083650",
       "name": "비에이치아이",
       "market": "KOSDAQ",
-      "price": 44850,
-      "volume_ratio": 3.06,
-      "price_change_pct": 7.43,
-      "score": 6.78
+      "price": 47750,
+      "volume_ratio": 3.88,
+      "price_change_pct": 6.47,
+      "score": 7.11
     },
     {
-      "code": "189300",
-      "name": "인텔리안테크",
-      "market": "KOSDAQ",
-      "price": 72400,
-      "volume_ratio": 3.29,
-      "price_change_pct": 6.78,
-      "score": 6.69
-    },
-    {
-      "code": "047810",
-      "name": "한국항공우주",
+      "code": "018880",
+      "name": "한온시스템",
       "market": "KOSPI",
-      "price": 106500,
-      "volume_ratio": 3.12,
-      "price_change_pct": 6.29,
-      "score": 6.27
+      "price": 3930,
+      "volume_ratio": 2.92,
+      "price_change_pct": 6.94,
+      "score": 6.39
     },
     {
-      "code": "036830",
-      "name": "솔브레인홀딩스",
+      "code": "027360",
+      "name": "아주IB투자",
       "market": "KOSDAQ",
-      "price": 40600,
-      "volume_ratio": 2.22,
-      "price_change_pct": 3.31,
-      "score": 3.88
+      "price": 4190,
+      "volume_ratio": 2.41,
+      "price_change_pct": 6.08,
+      "score": 5.44
+    },
+    {
+      "code": "006040",
+      "name": "동원산업",
+      "market": "KOSPI",
+      "price": 40250,
+      "volume_ratio": 2.47,
+      "price_change_pct": 5.64,
+      "score": 5.29
+    },
+    {
+      "code": "093520",
+      "name": "매커스",
+      "market": "KOSDAQ",
+      "price": 35550,
+      "volume_ratio": 2.01,
+      "price_change_pct": 5.8,
+      "score": 4.91
     }
   ],
   "value_results": [],
   "crash_results": [
     {
-      "code": "475960",
-      "name": "토모큐브",
+      "code": "491000",
+      "name": "리브스메드",
       "market": "KOSDAQ",
-      "price": 39700,
-      "volume_ratio": 2.67,
-      "price_change_pct": -4.57,
-      "score": 4.95
+      "price": 30650,
+      "volume_ratio": 6.08,
+      "price_change_pct": -25.06,
+      "score": 18.61
+    },
+    {
+      "code": "183300",
+      "name": "코미코",
+      "market": "KOSDAQ",
+      "price": 14890,
+      "volume_ratio": 2.01,
+      "price_change_pct": -7.17,
+      "score": 5.6
     }
   ],
-  "presurge_today_candidates": [],
-  "presurge_signal": [],
-  "presurge_volume_explosion": [],
-  "presurge_breakout_imminent": [],
-  "presurge_ai_recommended": []
+  "presurge_today_candidates": [
+    {
+      "code": "088980",
+      "name": "맥쿼리인프라",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 9740,
+      "price_change_pct": 1.56,
+      "volume_ratio": 2.25,
+      "value_ratio": 2.29,
+      "volatility_ratio": 1.24,
+      "pct_from_high": 2.5,
+      "supply_demand_score": 0.0,
+      "composite_score": 19.01,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_signal": [
+    {
+      "code": "088980",
+      "name": "맥쿼리인프라",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 9740,
+      "price_change_pct": 1.56,
+      "volume_ratio": 2.25,
+      "value_ratio": 2.29,
+      "volatility_ratio": 1.24,
+      "pct_from_high": 2.5,
+      "supply_demand_score": 0.0,
+      "composite_score": 19.01,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_volume_explosion": [
+    {
+      "code": "088980",
+      "name": "맥쿼리인프라",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 9740,
+      "price_change_pct": 1.56,
+      "volume_ratio": 2.25,
+      "value_ratio": 2.29,
+      "volatility_ratio": 1.24,
+      "pct_from_high": 2.5,
+      "supply_demand_score": 0.0,
+      "composite_score": 19.01,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_breakout_imminent": [
+    {
+      "code": "088980",
+      "name": "맥쿼리인프라",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 9740,
+      "price_change_pct": 1.56,
+      "volume_ratio": 2.25,
+      "value_ratio": 2.29,
+      "volatility_ratio": 1.24,
+      "pct_from_high": 2.5,
+      "supply_demand_score": 0.0,
+      "composite_score": 19.01,
+      "ai_score": 0.0
+    }
+  ],
+  "presurge_ai_recommended": [
+    {
+      "code": "088980",
+      "name": "맥쿼리인프라",
+      "market": "KOSPI",
+      "sector": null,
+      "price": 9740,
+      "price_change_pct": 1.56,
+      "volume_ratio": 2.25,
+      "value_ratio": 2.29,
+      "volatility_ratio": 1.24,
+      "pct_from_high": 2.5,
+      "supply_demand_score": 0.0,
+      "composite_score": 19.01,
+      "ai_score": 0.0
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 14:51:47",
+  "generated_at": "2026-12-28 17:46:26",
   "scanned_count": 400,
   "momentum_conditions": {
     "volume_surge_ratio": 2.0,
@@ -44,45 +44,107 @@
   },
   "momentum_results": [
     {
-      "code": "027360",
-      "name": "아주IB투자",
-      "market": "KOSDAQ",
-      "price": 5090,
-      "volume_ratio": 8.22,
-      "price_change_pct": 21.48,
-      "score": 18.96
+      "code": "229640",
+      "name": "LS에코에너지",
+      "market": "KOSPI",
+      "price": 54100,
+      "volume_ratio": 12.81,
+      "price_change_pct": 21.85,
+      "score": 23.73
     },
     {
-      "code": "100790",
-      "name": "미래에셋벤처투자",
+      "code": "445680",
+      "name": "큐리옥스바이오시스템즈",
       "market": "KOSDAQ",
-      "price": 23350,
-      "volume_ratio": 2.45,
-      "price_change_pct": 8.1,
-      "score": 6.5
-    }
-  ],
-  "value_results": [],
-  "crash_results": [
+      "price": 64400,
+      "volume_ratio": 2.52,
+      "price_change_pct": 17.52,
+      "score": 11.28
+    },
+    {
+      "code": "060720",
+      "name": "KH바텍",
+      "market": "KOSDAQ",
+      "price": 18340,
+      "volume_ratio": 4.15,
+      "price_change_pct": 13.35,
+      "score": 10.83
+    },
+    {
+      "code": "494120",
+      "name": "큐리오시스",
+      "market": "KOSDAQ",
+      "price": 29150,
+      "volume_ratio": 3.01,
+      "price_change_pct": 15.45,
+      "score": 10.73
+    },
+    {
+      "code": "121600",
+      "name": "나노신소재",
+      "market": "KOSDAQ",
+      "price": 87500,
+      "volume_ratio": 2.03,
+      "price_change_pct": 11.04,
+      "score": 7.55
+    },
+    {
+      "code": "0126Z0",
+      "name": "삼성에피스홀딩스",
+      "market": "KOSPI",
+      "price": 444000,
+      "volume_ratio": 3.05,
+      "price_change_pct": 8.16,
+      "score": 7.13
+    },
     {
       "code": "127120",
       "name": "제이에스링크",
       "market": "KOSDAQ",
-      "price": 23500,
-      "volume_ratio": 2.09,
-      "price_change_pct": -17.54,
-      "score": 10.87
+      "price": 25650,
+      "volume_ratio": 2.2,
+      "price_change_pct": 9.15,
+      "score": 6.77
     },
     {
-      "code": "328130",
-      "name": "루닛",
+      "code": "009520",
+      "name": "포스코엠텍",
       "market": "KOSDAQ",
-      "price": 13710,
-      "volume_ratio": 2.54,
-      "price_change_pct": -16.56,
-      "score": 10.81
+      "price": 11830,
+      "volume_ratio": 3.85,
+      "price_change_pct": 4.23,
+      "score": 5.96
+    },
+    {
+      "code": "010060",
+      "name": "OCI홀딩스",
+      "market": "KOSPI",
+      "price": 197300,
+      "volume_ratio": 2.03,
+      "price_change_pct": 7.34,
+      "score": 5.71
+    },
+    {
+      "code": "011780",
+      "name": "금호석유화학",
+      "market": "KOSPI",
+      "price": 110700,
+      "volume_ratio": 2.5,
+      "price_change_pct": 5.93,
+      "score": 5.47
+    },
+    {
+      "code": "475960",
+      "name": "토모큐브",
+      "market": "KOSDAQ",
+      "price": 44650,
+      "volume_ratio": 2.7,
+      "price_change_pct": 4.69,
+      "score": 5.05
     }
   ],
+  "value_results": [],
+  "crash_results": [],
   "presurge_today_candidates": [],
   "presurge_signal": [],
   "presurge_volume_explosion": [],

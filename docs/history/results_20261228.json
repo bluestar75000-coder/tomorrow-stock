@@ -1,0 +1,153 @@
+{
+  "generated_at": "2026-12-28 17:46:26",
+  "scanned_count": 400,
+  "momentum_conditions": {
+    "volume_surge_ratio": 2.0,
+    "price_change_min_pct": 3.0
+  },
+  "value_conditions": {
+    "volume_ratio_min": 1.5,
+    "per_max_default": 10.0,
+    "per_max_growth": 20.0,
+    "top_n_per_sector": 2,
+    "growth_sector_keywords": [
+      "반도체",
+      "전자",
+      "IT",
+      "소프트웨어",
+      "인터넷",
+      "게임",
+      "바이오",
+      "제약",
+      "생물",
+      "2차전지",
+      "전지",
+      "로봇",
+      "통신장비",
+      "우주항공"
+    ]
+  },
+  "crash_conditions": {
+    "volume_surge_ratio": 2.0,
+    "price_drop_min_pct": 3.0
+  },
+  "presurge_conditions": {
+    "price_change_max_pct": 3.0,
+    "volume_ratio_min": 1.5,
+    "value_ratio_min": 1.5,
+    "volatility_ratio_range": [
+      1.2,
+      3.0
+    ],
+    "high_proximity_max_pct": 10.0,
+    "note": "AI 추천 종목은 실제 ML 모델이 아니라 정규화된 지표의 가중합(규칙 기반) 점수입니다. 백테스트 결과 당일/익일 단타보다 3~5일 관점에서 유효했습니다."
+  },
+  "momentum_results": [
+    {
+      "code": "229640",
+      "name": "LS에코에너지",
+      "market": "KOSPI",
+      "price": 54100,
+      "volume_ratio": 12.81,
+      "price_change_pct": 21.85,
+      "score": 23.73
+    },
+    {
+      "code": "445680",
+      "name": "큐리옥스바이오시스템즈",
+      "market": "KOSDAQ",
+      "price": 64400,
+      "volume_ratio": 2.52,
+      "price_change_pct": 17.52,
+      "score": 11.28
+    },
+    {
+      "code": "060720",
+      "name": "KH바텍",
+      "market": "KOSDAQ",
+      "price": 18340,
+      "volume_ratio": 4.15,
+      "price_change_pct": 13.35,
+      "score": 10.83
+    },
+    {
+      "code": "494120",
+      "name": "큐리오시스",
+      "market": "KOSDAQ",
+      "price": 29150,
+      "volume_ratio": 3.01,
+      "price_change_pct": 15.45,
+      "score": 10.73
+    },
+    {
+      "code": "121600",
+      "name": "나노신소재",
+      "market": "KOSDAQ",
+      "price": 87500,
+      "volume_ratio": 2.03,
+      "price_change_pct": 11.04,
+      "score": 7.55
+    },
+    {
+      "code": "0126Z0",
+      "name": "삼성에피스홀딩스",
+      "market": "KOSPI",
+      "price": 444000,
+      "volume_ratio": 3.05,
+      "price_change_pct": 8.16,
+      "score": 7.13
+    },
+    {
+      "code": "127120",
+      "name": "제이에스링크",
+      "market": "KOSDAQ",
+      "price": 25650,
+      "volume_ratio": 2.2,
+      "price_change_pct": 9.15,
+      "score": 6.77
+    },
+    {
+      "code": "009520",
+      "name": "포스코엠텍",
+      "market": "KOSDAQ",
+      "price": 11830,
+      "volume_ratio": 3.85,
+      "price_change_pct": 4.23,
+      "score": 5.96
+    },
+    {
+      "code": "010060",
+      "name": "OCI홀딩스",
+      "market": "KOSPI",
+      "price": 197300,
+      "volume_ratio": 2.03,
+      "price_change_pct": 7.34,
+      "score": 5.71
+    },
+    {
+      "code": "011780",
+      "name": "금호석유화학",
+      "market": "KOSPI",
+      "price": 110700,
+      "volume_ratio": 2.5,
+      "price_change_pct": 5.93,
+      "score": 5.47
+    },
+    {
+      "code": "475960",
+      "name": "토모큐브",
+      "market": "KOSDAQ",
+      "price": 44650,
+      "volume_ratio": 2.7,
+      "price_change_pct": 4.69,
+      "score": 5.05
+    }
+  ],
+  "value_results": [],
+  "crash_results": [],
+  "presurge_today_candidates": [],
+  "presurge_signal": [],
+  "presurge_volume_explosion": [],
+  "presurge_breakout_imminent": [],
+  "presurge_ai_recommended": []
+}

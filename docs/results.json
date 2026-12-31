@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 15:06:20",
+  "generated_at": "2026-12-31 15:19:20",
   "scanned_count": 400,
   "momentum_conditions": {
     "volume_surge_ratio": 2.0,
@@ -188,32 +188,7 @@
       "score": 5.13
     }
   ],
-  "value_results": [
-    {
-      "code": "032190",
-      "name": "다우데이타",
-      "market": "KOSDAQ",
-      "sector": "우량기업부",
-      "is_growth": false,
-      "price": 24250,
-      "volume_ratio": 1.9,
-      "per": 4.24,
-      "pbr": 0.58,
-      "score": 4.48
-    },
-    {
-      "code": "137400",
-      "name": "피엔티",
-      "market": "KOSDAQ",
-      "sector": "우량기업부",
-      "is_growth": false,
-      "price": 28650,
-      "volume_ratio": 1.56,
-      "per": 8.95,
-      "pbr": 1.05,
-      "score": 1.75
-    }
-  ],
+  "value_results": [],
   "crash_results": [
     {
       "code": "170920",
